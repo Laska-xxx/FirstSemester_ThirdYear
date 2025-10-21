@@ -13,5 +13,20 @@ MonoBehaviour:
   m_Name: AudioDataSO
   m_EditorClassIdentifier: 
   Id: 
-  AudioDatas: []
+  Type: 1
+  DangerousAudioDatas:
+  - AudioClip: {fileID: 0}
+    Volume: 0
+  FriendlyAudioDatas:
+  - AudioClip: {fileID: 0}
+    Volume: 0
+  - AudioClip: {fileID: 0}
+    Volume: 0
+  NeutralAudioDatas:
+  - AudioClip: {fileID: 0}
+    Volume: 0
+  - AudioClip: {fileID: 0}
+    Volume: 0
+  - AudioClip: {fileID: 0}
+    Volume: 0
   Description: 
