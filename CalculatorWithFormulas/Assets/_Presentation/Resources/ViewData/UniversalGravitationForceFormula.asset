@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: UniversalGravitationForceFormula
+  m_EditorClassIdentifier: Assembly-CSharp:CalculatorSystem.Data:UniversalGravitationForceFormula
+  <Formula>k__BackingField: F = Gm<sub>1</sub>m<sub>2</sub>/r<sup>2</sup>
+  <Args>k__BackingField:
+  - <Name>k__BackingField: Mass<sub>1</sub>
+  - <Name>k__BackingField: Mass<sub>2</sub>
+  - <Name>k__BackingField: Radius
