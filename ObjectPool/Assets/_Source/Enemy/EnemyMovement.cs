@@ -16,12 +16,14 @@ namespace Enemy
             StopCoroutine(MoveCorutine());
         }
 
-        IEnumerator MoveCorutine()
+        private IEnumerator MoveCorutine()
         {
             while (true)
             {
-                _rb.AddForce(new Vector2(_rb.position.x * 1.5f, _rb.position.y * CreatureData.JumpForce));
-                yield return new WaitForSeconds(2);
+                _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, 0f);
+                _rb.AddForce(Vector2.up * CreatureData.JumpForce, ForceMode2D.Impulse);
+                _rb.AddForce(Vector2.left * 3, ForceMode2D.Impulse);
+                yield return new WaitForSeconds(1f);
             }
         }
 

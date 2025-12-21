@@ -37,10 +37,10 @@ namespace HitIfCollision
 
         private void OnCollisionEnter2D(Collision2D collision)
         {
+            print(collision);
             if (collision.gameObject.TryGetComponent<IDamageble>(out var prey))
             {
                 prey.GetDamage(_damage);
-                print(_baseComponent);
             }
             else
             {

@@ -6,8 +6,10 @@ namespace Player
     public class PlayerHealth : CreatureHealth
     {
         private ViewPlayerHealth _viewPlayerHealth;
+        private PlayerMovement _playerMove;
         public void Init(ViewPlayerHealth view)
         {
+            _playerMove = GetComponent<PlayerMovement>();
             _curHealth = creatureData.MaxHealth;
             _viewPlayerHealth = view;
             _viewPlayerHealth.SpawnHealthPont(_curHealth);
@@ -16,6 +18,8 @@ namespace Player
         {
             base.GetDamage(damage);
             _viewPlayerHealth.UpdateHealth(damage);
+            _playerMove?.Move();
+
         }
         public override void Die()
         {

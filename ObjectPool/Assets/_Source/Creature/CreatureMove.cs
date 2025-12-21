@@ -7,7 +7,7 @@ namespace Creature
         [field: SerializeField] public CreatureDataSO CreatureData {  get; private set; }
         protected Rigidbody2D _rb;
 
-        private void Start()
+        private void Awake()
         {
             _rb = GetComponent<Rigidbody2D>();
         }

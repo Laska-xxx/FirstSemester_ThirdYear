@@ -7,7 +7,7 @@ namespace Player
     {
         public override void Move()
         {
-            _rb.linearVelocity = new Vector2(_rb.velocity.x, 0f);
+            _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, 0f);
             _rb.AddForce(Vector2.up * CreatureData.JumpForce, ForceMode2D.Impulse);
         }
     }

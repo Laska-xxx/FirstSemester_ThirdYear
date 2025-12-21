@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: BulletDataSO
   m_EditorClassIdentifier: 
   <Damage>k__BackingField: 1
-  <Speed>k__BackingField: 2
+  <Speed>k__BackingField: 20
