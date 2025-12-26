@@ -14,8 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <RecourceViewData>k__BackingField:
   - <ResourceType>k__BackingField: 0
-    <ActiveStateIcon>k__BackingField: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-    <DecayStateIcon>k__BackingField: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+    <EnrichStateIcon>k__BackingField: {fileID: -549666504120319459, guid: e3090518e41830e45b97a0fa4aeb16f6, type: 3}
+    <DecayStateIcon>k__BackingField: {fileID: -8049452319420792978, guid: 5d714f398b6a6574e8d2391732857ae9, type: 3}
   - <ResourceType>k__BackingField: 1
-    <ActiveStateIcon>k__BackingField: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-    <DecayStateIcon>k__BackingField: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
+    <EnrichStateIcon>k__BackingField: {fileID: 3158929987715322750, guid: 211e49b4c4163d44893ff8b2900b0848, type: 3}
+    <DecayStateIcon>k__BackingField: {fileID: 1802264961444949584, guid: 1a43f6afb303ef547ab6f0c727e185a7, type: 3}
+  - <ResourceType>k__BackingField: 3
+    <EnrichStateIcon>k__BackingField: {fileID: 6503152931036122230, guid: 1787c2195260a3f4b8ba7bc33f288c86, type: 3}
+    <DecayStateIcon>k__BackingField: {fileID: 6294254321852145617, guid: 97f84755a5cf2b344a6c3257f4f6e245, type: 3}
+  - <ResourceType>k__BackingField: 4
+    <EnrichStateIcon>k__BackingField: {fileID: -3880209816172147080, guid: d741350a9979c724e866d9293e184b3b, type: 3}
+    <DecayStateIcon>k__BackingField: {fileID: -2057969218211392231, guid: 03f54650bd08e5a419bf34f594ed78bf, type: 3}

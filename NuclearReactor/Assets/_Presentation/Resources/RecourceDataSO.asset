@@ -12,4 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9dea6dd8a6efa334fa1f1ba3dff041d3, type: 3}
   m_Name: RecourceDataSO
   m_EditorClassIdentifier: 
-  <RecourceViewData>k__BackingField: []
+  <RecourceViewData>k__BackingField:
+  - <ResourceType>k__BackingField: 0
+    <EnrichTime>k__BackingField: 3
+    <DecayTime>k__BackingField: 7
+  - <ResourceType>k__BackingField: 1
+    <EnrichTime>k__BackingField: 2
+    <DecayTime>k__BackingField: 5
+  - <ResourceType>k__BackingField: 3
+    <EnrichTime>k__BackingField: 4
+    <DecayTime>k__BackingField: 5
+  - <ResourceType>k__BackingField: 4
+    <EnrichTime>k__BackingField: 2
+    <DecayTime>k__BackingField: 4
